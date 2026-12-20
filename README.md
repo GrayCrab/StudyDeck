@@ -9,6 +9,7 @@
 3. 在任务面板领取经验，推进月度通行证。打开赛季衣橱，搭配头像框、主页背景、计时器和学习库主题。
 
 可选的 ACM 面板读取 PigPigMe 导出的本地 training.json。无需提供平台密码。游戏厅还包含余烬远征、星轨补给站和藏品汰换。
+https://github.com/XTianQAQ/PigPigMe-public
 
 ## 从源码运行
 
